@@ -1,0 +1,16 @@
+.DS_Store
+*.pyc
+*.egg-info
+*.swp
+tags
+wdp/docs/current
+wdp/public/frontend
+node_modules
+frontend/node_modules
+wdp/public/node_modules
+wdp/www/wdp.html
+.yarn-integrity
+**/__pycache__
+node_modules/
+experiments
+*.sql

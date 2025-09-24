@@ -1,0 +1,18 @@
+include MANIFEST.in
+include requirements.txt
+include *.json
+include *.md
+include *.py
+include *.txt
+recursive-include wdp *.css
+recursive-include wdp *.csv
+recursive-include wdp *.html
+recursive-include wdp *.ico
+recursive-include wdp *.js
+recursive-include wdp *.json
+recursive-include wdp *.md
+recursive-include wdp *.png
+recursive-include wdp *.py
+recursive-include wdp *.svg
+recursive-include wdp *.txt
+recursive-exclude wdp *.pyc
